@@ -1,0 +1,8 @@
+{
+  "name": "finals",
+  "description": "An app to connect citizens of Nashik with their elected representative, Shri. Pravin Tidme. It provides updates, handles complaints, guides voters, and promotes development work transparently.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}

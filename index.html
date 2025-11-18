@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aapla Nagarsevak</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <style>
+      .font-en { font-family: 'Roboto', sans-serif; }
+      .font-mr { font-family: 'Noto Sans Devanagari', sans-serif; }
+      @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes slide-in-up {
+        from { transform: translateY(20px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+      .animate-fade-in {
+        animation: fade-in 1s ease-out forwards;
+      }
+      .animate-slide-in-up {
+        animation: slide-in-up 0.8s ease-out forwards;
+      }
+      @keyframes slide-down {
+        from { transform: translateY(-20%); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+      .animate-slide-down {
+        animation: slide-down 0.3s ease-out forwards;
+      }
+      @keyframes pulse-slow {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.05);
+        }
+      }
+      .animate-pulse-slow {
+        animation: pulse-slow 2.5s infinite cubic-bezier(0.4, 0, 0.6, 1);
+      }
+      @keyframes kenburns-zoom-in {
+        0% {
+          transform: scale(1);
+        }
+        100% {
+          transform: scale(1.1);
+        }
+      }
+      .animate-kenburns {
+        animation: kenburns-zoom-in 6s ease-out forwards;
+      }
+      @keyframes fade-scale-in {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+      }
+      .animate-fade-scale-in {
+          animation: fade-scale-in 0.5s ease-out forwards;
+      }
+      @keyframes draw-check {
+        from {
+          stroke-dashoffset: 100;
+        }
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      .animate-draw-check {
+        stroke-dasharray: 100;
+        stroke-dashoffset: 100;
+        animation: draw-check 0.5s ease-in-out forwards;
+        animation-delay: 0.2s;
+      }
+      @keyframes soft-glow {
+        0% { filter: drop-shadow(0 0 5px #FF7A00); }
+        50% { filter: drop-shadow(0 0 20px #FF7A00); }
+        100% { filter: drop-shadow(0 0 5px #FF7A00); }
+      }
+      .animate-soft-glow {
+        animation: soft-glow 4s ease-in-out infinite;
+      }
+      @keyframes fade-in-up-text {
+        from { opacity: 0; transform: translateY(15px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in-up-text {
+        animation: fade-in-up-text 0.8s ease-out forwards;
+      }
+      @keyframes pulse-glow {
+        0%, 100% {
+          transform: scale(0.95);
+          box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.7);
+        }
+        70% {
+          transform: scale(1);
+          box-shadow: 0 0 0 20px rgba(249, 115, 22, 0);
+        }
+      }
+      .animate-pulse-glow {
+        animation: pulse-glow 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

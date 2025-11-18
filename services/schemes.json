@@ -1,0 +1,191 @@
+
+[
+  {
+    "id": "pmay-u",
+    "name_en": "Pradhan Mantri Awas Yojana (Urban)",
+    "name_mr": "प्रधानमंत्री आवास योजना (शहरी)",
+    "category_en": "Housing",
+    "category_mr": "गृहनिर्माण",
+    "benefits_en": "Provides central assistance to urban local bodies and other implementing agencies for providing houses to all eligible families.",
+    "benefits_mr": "सर्व पात्र कुटुंबांना घरे देण्यासाठी शहरी स्थानिक स्वराज्य संस्था आणि इतर अंमलबजावणी एजन्सींना केंद्रीय सहाय्य प्रदान करते.",
+    "documents_en": "Aadhaar Card, Proof of not owning a pucca house, Income Certificate.",
+    "documents_mr": "आधार कार्ड, पक्के घर नसल्याचा पुरावा, उत्पन्नाचा दाखला.",
+    "rules": {
+      "income_max": 600000,
+      "location": ["urban"],
+      "is_not_own_house": true
+    },
+    "reasoning": {
+      "income_max": {
+        "eligible_en": "Your income is within the ₹6 Lakh limit.",
+        "eligible_mr": "तुमचे उत्पन्न ₹6 लाखांच्या मर्यादेत आहे.",
+        "ineligible_en": "Your annual income exceeds the ₹6 Lakh limit.",
+        "ineligible_mr": "तुमचे वार्षिक उत्पन्न ₹6 लाखांपेक्षा जास्त आहे."
+      },
+      "location": {
+        "eligible_en": "You reside in an urban area.",
+        "eligible_mr": "तुम्ही शहरी भागात राहता.",
+        "ineligible_en": "This scheme is only for urban residents.",
+        "ineligible_mr": "ही योजना फक्त शहरी रहिवाशांसाठी आहे."
+      },
+      "is_not_own_house": {
+        "eligible_en": "You do not own a pucca house.",
+        "eligible_mr": "तुमच्या मालकीचे पक्के घर नाही.",
+        "ineligible_en": "You must not own a pucca house anywhere in India.",
+        "ineligible_mr": "तुमच्या नावावर भारतात कुठेही पक्के घर नसावे."
+      }
+    }
+  },
+  {
+    "id": "pm-kisan",
+    "name_en": "PM Kisan Samman Nidhi",
+    "name_mr": "पीएम किसान सन्मान निधी",
+    "category_en": "Farmer",
+    "category_mr": "शेतकरी",
+    "benefits_en": "Provides income support of ₹6,000 per year in three equal installments to all landholding farmer families.",
+    "benefits_mr": "सर्व जमीनधारक शेतकरी कुटुंबांना तीन समान हप्त्यांमध्ये प्रतिवर्षी ₹6,000 उत्पन्न समर्थन प्रदान करते.",
+    "documents_en": "Aadhaar Card, Land ownership documents (7/12 extract), Bank account details.",
+    "documents_mr": "आधार कार्ड, जमिनीच्या मालकीची कागदपत्रे (७/१२ उतारा), बँक खात्याचा तपशील.",
+    "rules": {
+      "is_farmer": true
+    },
+    "reasoning": {
+      "is_farmer": {
+        "eligible_en": "You are a farmer.",
+        "eligible_mr": "तुम्ही शेतकरी आहात.",
+        "ineligible_en": "You must be registered as a farmer.",
+        "ineligible_mr": "तुम्ही शेतकरी म्हणून नोंदणीकृत असणे आवश्यक आहे."
+      }
+    }
+  },
+  {
+    "id": "ayushman-bharat",
+    "name_en": "Ayushman Bharat PM-JAY",
+    "name_mr": "आयुष्मान भारत पंतप्रधान-जय",
+    "category_en": "Health",
+    "category_mr": "आरोग्य",
+    "benefits_en": "Provides health coverage of up to ₹5 lakh per family per year for secondary and tertiary care hospitalization.",
+    "benefits_mr": "दुय्यम आणि तृतीयक काळजी रुग्णालयात दाखल होण्यासाठी प्रति कुटुंब प्रति वर्ष ₹5 लाखांपर्यंतचे आरोग्य संरक्षण प्रदान करते.",
+    "documents_en": "Aadhaar Card, Ration Card (BPL/AAY), Proof of Residence.",
+    "documents_mr": "आधार कार्ड, रेशन कार्ड (बीपीएल/एएवाय), रहिवासी पुरावा.",
+    "rules": {
+      "bpl_required": true
+    },
+    "reasoning": {
+      "bpl_required": {
+        "eligible_en": "You have a BPL/AAY ration card.",
+        "eligible_mr": "तुमच्याकडे बीपीएल/एएवाय रेशन कार्ड आहे.",
+        "ineligible_en": "You must be a BPL or AAY card holder.",
+        "ineligible_mr": "तुम्ही बीपीएल किंवा एएवाय कार्ड धारक असणे आवश्यक आहे."
+      }
+    }
+  },
+  {
+    "id": "pm-ujjwala",
+    "name_en": "PM Ujjwala Yojana",
+    "name_mr": "पंतप्रधान उज्ज्वला योजना",
+    "category_en": "Women",
+    "category_mr": "महिला",
+    "benefits_en": "Provides deposit-free LPG connection to women from adult BPL households.",
+    "benefits_mr": "प्रौढ बीपीएल कुटुंबातील महिलांना ठेव-मुक्त एलपीजी कनेक्शन प्रदान करते.",
+    "documents_en": "Aadhaar Card, BPL Ration Card, Bank account details, Photograph.",
+    "documents_mr": "आधार कार्ड, बीपीएल रेशन कार्ड, बँक खात्याचा तपशील, फोटो.",
+    "rules": {
+      "age_min": 18,
+      "gender": ["female"],
+      "bpl_required": true
+    },
+    "reasoning": {
+      "age_min": {
+        "eligible_en": "You are 18 years or older.",
+        "eligible_mr": "तुमचे वय १८ वर्षे किंवा त्याहून अधिक आहे.",
+        "ineligible_en": "You must be at least 18 years old.",
+        "ineligible_mr": "तुमचे वय किमान १८ वर्षे असणे आवश्यक आहे."
+      },
+      "gender": {
+        "eligible_en": "You are a woman.",
+        "eligible_mr": "तुम्ही महिला आहात.",
+        "ineligible_en": "This scheme is only for women.",
+        "ineligible_mr": "ही योजना फक्त महिलांसाठी आहे."
+      },
+      "bpl_required": {
+        "eligible_en": "You have a BPL card.",
+        "eligible_mr": "तुमच्याकडे बीपीएल कार्ड आहे.",
+        "ineligible_en": "A BPL card is required for this scheme.",
+        "ineligible_mr": "या योजनेसाठी बीपीएल कार्ड आवश्यक आहे."
+      }
+    }
+  },
+  {
+    "id": "scholarship-sc",
+    "name_en": "Post-Matric Scholarship for SC Students",
+    "name_mr": "अनुसूचित जातीच्या विद्यार्थ्यांसाठी पोस्ट-मॅट्रिक शिष्यवृत्ती",
+    "category_en": "Student",
+    "category_mr": "विद्यार्थी",
+    "benefits_en": "Financial assistance to students of Scheduled Castes for pursuing post-matriculation courses.",
+    "benefits_mr": "अनुसूचित जातीच्या विद्यार्थ्यांना पोस्ट-मॅट्रिक अभ्यासक्रम करण्यासाठी आर्थिक सहाय्य.",
+    "documents_en": "Aadhaar Card, Caste Certificate (SC), Income Certificate, Previous year's mark sheet, School/College ID.",
+    "documents_mr": "आधार कार्ड, जातीचा दाखला (SC), उत्पन्नाचा दाखला, मागील वर्षाची गुणपत्रिका, शाळा/कॉलेज ओळखपत्र.",
+    "rules": {
+      "is_student": true,
+      "category": ["SC"],
+      "income_max": 250000
+    },
+    "reasoning": {
+      "is_student": {
+        "eligible_en": "You are a student.",
+        "eligible_mr": "तुम्ही विद्यार्थी आहात.",
+        "ineligible_en": "You must be a student to apply.",
+        "ineligible_mr": "अर्ज करण्यासाठी तुम्ही विद्यार्थी असणे आवश्यक आहे."
+      },
+      "category": {
+        "eligible_en": "You belong to the SC category.",
+        "eligible_mr": "तुम्ही अनुसूचित जाती प्रवर्गातील आहात.",
+        "ineligible_en": "This scheme is specifically for SC category students.",
+        "ineligible_mr": "ही योजना विशेषतः अनुसूचित जाती प्रवर्गातील विद्यार्थ्यांसाठी आहे."
+      },
+      "income_max": {
+        "eligible_en": "Your family income is within the limit.",
+        "eligible_mr": "तुमचे कौटुंबिक उत्पन्न मर्यादेत आहे.",
+        "ineligible_en": "Family income should not exceed ₹2.5 Lakh per annum.",
+        "ineligible_mr": "कौटुंबिक उत्पन्न वार्षिक ₹2.5 लाखांपेक्षा जास्त नसावे."
+      }
+    }
+  },
+  {
+    "id": "widow-pension-mh",
+    "name_en": "Sanjay Gandhi Niradhar Yojana (Widow Pension)",
+    "name_mr": "संजय गांधी निराधार योजना (विधवा निवृत्तीवेतन)",
+    "category_en": "Women",
+    "category_mr": "महिला",
+    "benefits_en": "Provides monthly financial assistance to destitute widows in Maharashtra.",
+    "benefits_mr": "महाराष्ट्रातील निराधार विधवांना मासिक आर्थिक सहाय्य प्रदान करते.",
+    "documents_en": "Aadhaar Card, Death certificate of husband, Income Certificate, Proof of Residence.",
+    "documents_mr": "आधार कार्ड, पतीचा मृत्यूचा दाखला, उत्पन्नाचा दाखला, रहिवासी पुरावा.",
+    "rules": {
+      "age_max": 65,
+      "marital_status": ["widow"],
+      "income_max": 21000
+    },
+    "reasoning": {
+      "age_max": {
+        "eligible_en": "Your age is below 65.",
+        "eligible_mr": "तुमचे वय ६५ पेक्षा कमी आहे.",
+        "ineligible_en": "Your age must be below 65 years.",
+        "ineligible_mr": "तुमचे वय ६५ वर्षांपेक्षा कमी असणे आवश्यक आहे."
+      },
+       "marital_status": {
+        "eligible_en": "Your marital status is widow.",
+        "eligible_mr": "तुमची वैवाहिक स्थिती विधवा आहे.",
+        "ineligible_en": "You must be a widow to apply for this pension.",
+        "ineligible_mr": "या निवृत्तीवेतनाचा अर्ज करण्यासाठी तुम्ही विधवा असणे आवश्यक आहे."
+      },
+      "income_max": {
+        "eligible_en": "Your income is within the limit.",
+        "eligible_mr": "तुमचे उत्पन्न मर्यादेत आहे.",
+        "ineligible_en": "Your income exceeds the ₹21,000 limit.",
+        "ineligible_mr": "तुमचे उत्पन्न ₹21,000 मर्यादेपेक्षा जास्त आहे."
+      }
+    }
+  }
+]
